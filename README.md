@@ -51,41 +51,11 @@ Projeto da **Global Solution FIAP 2026.2**: uma solução de **CitizenTech** que
 
 **Tecnologias:** Python, JSON, validações e tratamento de erros, estrutura modular em pacotes.
 
-### 🌱 AgroVision Orbit
-
-Sistema voltado para **agricultura de precisão**, utilizando IoT, sensores e análise de dados para auxiliar no monitoramento de condições agrícolas.
-
-**Tecnologias:** Python, JavaScript, HTML, CSS, Arduino/ESP32 e IoT.
-
 ### 📚 JOVI – Modo Estudante
 
 Assistente de estudos em Python que identifica sozinho quando o conteúdo é de estudo e ativa o **Modo Estudante**. A partir de imagens e PDFs, ele extrai o texto com **OCR**, organiza o conteúdo e gera **resumos** com Inteligência Artificial. Os dados ficam salvos em JSON, e o projeto é dividido em pacotes para facilitar a manutenção.
 
 **Tecnologias:** Python, OpenCV, OCR.space API, Tesseract, Transformers e JSON.
-
-### 📄 Mesclador de Arquivos
-
-Aplicação em Python para selecionar e unir múltiplos arquivos em um único documento PDF.
-
-**Tecnologias:** Python.
-
-### 📊 Criar Planilha
-
-Script desenvolvido em Python para gerar planilhas automaticamente a partir dos dados fornecidos pelo usuário.
-
-**Tecnologias:** Python e OpenPyXL.
-
-### 📄 Mesclador de Arquivos
-
-Aplicação em Python para selecionar e unir múltiplos arquivos em um único documento PDF.
-
-**Tecnologias:** Python.
-
-### 📊 Criar Planilha
-
-Script desenvolvido em Python para gerar planilhas automaticamente a partir dos dados fornecidos pelo usuário.
-
-**Tecnologias:** Python e OpenPyXL.
 
 ### 📄 Mesclador de Arquivos
 
