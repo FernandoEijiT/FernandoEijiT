@@ -39,17 +39,53 @@ Também possuo conhecimentos em:
 
 ## 📌 Projetos em destaque
 
+### 🤝 Rede Digna
+
+Projeto da **Global Solution FIAP 2026.2**: uma solução de **CitizenTech** que conecta ONGs e voluntários na região central de São Paulo. Fiquei responsável pela parte em **Python**, uma aplicação em terminal com:
+
+* Cadastro de ONGs e voluntários
+* Cadastro, edição, exclusão, inscrição e consulta de ações de voluntariado
+* Leituras de ocupação e temperatura, com regras de alerta
+* Ranking de distritos prioritários, com base no Censo da População em Situação de Rua 2021 (SMADS)
+* Indicadores e relatórios gerais e por ONG, com opção de salvar em arquivo
+
+**Tecnologias:** Python, JSON, validações e tratamento de erros, estrutura modular em pacotes.
+
 ### 🌱 AgroVision Orbit
 
 Sistema voltado para **agricultura de precisão**, utilizando IoT, sensores e análise de dados para auxiliar no monitoramento de condições agrícolas.
 
 **Tecnologias:** Python, JavaScript, HTML, CSS, Arduino/ESP32 e IoT.
 
-### 📷 Modo Estudante
+### 📚 JOVI – Modo Estudante
 
-Projeto que utiliza **Inteligência Artificial e processamento de imagens** para melhorar fotografias de quadros e anotações, realizar OCR e auxiliar na organização e resumo dos conteúdos.
+Assistente de estudos em Python que identifica sozinho quando o conteúdo é de estudo e ativa o **Modo Estudante**. A partir de imagens e PDFs, ele extrai o texto com **OCR**, organiza o conteúdo e gera **resumos** com Inteligência Artificial. Os dados ficam salvos em JSON, e o projeto é dividido em pacotes para facilitar a manutenção.
 
-**Tecnologias:** Python, OpenCV, YOLO, Google Cloud Vision e Transformers.
+**Tecnologias:** Python, OpenCV, OCR.space API, Tesseract, Transformers e JSON.
+
+### 📄 Mesclador de Arquivos
+
+Aplicação em Python para selecionar e unir múltiplos arquivos em um único documento PDF.
+
+**Tecnologias:** Python.
+
+### 📊 Criar Planilha
+
+Script desenvolvido em Python para gerar planilhas automaticamente a partir dos dados fornecidos pelo usuário.
+
+**Tecnologias:** Python e OpenPyXL.
+
+### 📄 Mesclador de Arquivos
+
+Aplicação em Python para selecionar e unir múltiplos arquivos em um único documento PDF.
+
+**Tecnologias:** Python.
+
+### 📊 Criar Planilha
+
+Script desenvolvido em Python para gerar planilhas automaticamente a partir dos dados fornecidos pelo usuário.
+
+**Tecnologias:** Python e OpenPyXL.
 
 ### 📄 Mesclador de Arquivos
 
